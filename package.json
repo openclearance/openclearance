@@ -13,7 +13,7 @@
     "deploy": "astro build && wrangler pages deploy dist --project-name=openclearance --branch=main --commit-dirty=true"
   },
   "dependencies": {
-    "astro": "^7.5.1",
+    "astro": "^7.5.2",
     "marked": "^18.1.1"
   },
   "devDependencies": {
